@@ -1,4 +1,4 @@
-import type { RailGarment } from "@/components/ui/product-rail-gallery";
+چجimport type { RailGarment } from "@/components/ui/product-rail-gallery";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ALL page copy lives here. Components only render what this file provides.
@@ -189,6 +189,68 @@ export const products: Product[] = [
     ],
   },
   {
+    slug: "patient-blue-clover",
+    title: "ست بیمار مردانه (طرح چهارپر آبی)",
+    collection: "patient",
+    fabric: "[پارچه]",
+    use: "بخش بستری",
+    type: "[یکبارمصرف / چندبارمصرف]",
+    summary: "پیراهن آستین‌کوتاه یقه‌باز دکمه‌دار با جیب سینه و شلوار کمرکشی؛ طرح چهارپر آبی روی زمینه‌ی روشن.",
+    description: [
+      "ست دو‌تکه‌ی بیمار مردانه با پیراهن آستین‌کوتاه دکمه‌دار و شلوار کمرکشی، دوخته‌شده با طرح چهارپر آبی روی زمینه‌ی روشن.",
+      ORDER_NOTE,
+      "[سایزبندی و رنگ‌های موجود]",
+    ],
+    details: ["بخش بستری", "پیراهن آستین‌کوتاه و شلوار", "یقه‌باز دکمه‌دار با جیب سینه", "شلوار کمرکشی", "سفارش عمده", "[سایزبندی]"],
+    images: [
+      { src: "/images/products/patient-blue-clover-1.jpg", label: "نمای کامل ست بیمار مردانه طرح چهارپر آبی روی مدل", contain: true },
+      { src: "/images/products/patient-blue-clover-2.jpg", label: "نمای تخت پیراهن و شلوار طرح چهارپر آبی", contain: true },
+      { src: "/images/products/patient-blue-clover-3.jpg", label: "نمای زاویه‌دار و تاشده‌ی ست طرح چهارپر آبی", contain: true },
+      { src: "/images/products/patient-blue-clover-4.jpg", label: "نمای نزدیک یقه، دکمه‌ها، جیب و بافت طرح چهارپر آبی", contain: true },
+    ],
+  },
+  {
+    slug: "patient-blue-micro",
+    title: "ست بیمار مردانه (طرح ریزنقش آبی)",
+    collection: "patient",
+    fabric: "[پارچه]",
+    use: "بخش بستری",
+    type: "[یکبارمصرف / چندبارمصرف]",
+    summary: "پیراهن آستین‌کوتاه یقه‌باز دکمه‌دار با جیب سینه و شلوار کمرکشی؛ طرح ریزنقش آبی روی زمینه‌ی روشن.",
+    description: [
+      "ست دو‌تکه‌ی بیمار مردانه با پیراهن آستین‌کوتاه دکمه‌دار و شلوار کمرکشی، دوخته‌شده با طرح ریزنقش آبی روی زمینه‌ی روشن.",
+      ORDER_NOTE,
+      "[سایزبندی و رنگ‌های موجود]",
+    ],
+    details: ["بخش بستری", "پیراهن آستین‌کوتاه و شلوار", "یقه‌باز دکمه‌دار با جیب سینه", "شلوار کمرکشی", "سفارش عمده", "[سایزبندی]"],
+    images: [
+      { src: "/images/products/patient-blue-micro-1.jpg", label: "نمای کامل ست بیمار مردانه طرح ریزنقش آبی روی مدل", contain: true },
+      { src: "/images/products/patient-blue-micro-2.jpg", label: "نمای تخت پیراهن و شلوار طرح ریزنقش آبی", contain: true },
+      { src: "/images/products/patient-blue-micro-3.jpg", label: "نمای زاویه‌دار ست طرح ریزنقش آبی", contain: true },
+      { src: "/images/products/patient-blue-micro-4.jpg", label: "نمای نزدیک یقه، نوار دوزی، دکمه‌ها و جیب طرح ریزنقش آبی", contain: true },
+    ],
+  },
+  {
+    slug: "patient-pink-trim",
+    title: "ست بیمار زنانه (نوار دوزی صورتی با کلاه)",
+    collection: "patient",
+    fabric: "[پارچه]",
+    use: "بخش بستری",
+    type: "[یکبارمصرف / چندبارمصرف]",
+    summary: "پیراهن آستین‌بلند دکمه‌دار، شلوار کمرکشی و کلاه هم‌طرح با نوار دوزی صورتی.",
+    description: [
+      "ست سه‌تکه‌ی بیمار زنانه شامل پیراهن آستین‌بلند دکمه‌دار، شلوار کمرکشی و کلاه هم‌طرح با نوار دوزی صورتی روی جیب‌ها، سرآستین، یقه و کلاه.",
+      ORDER_NOTE,
+      "[نوع یقه، سایزبندی و رنگ‌های موجود]",
+    ],
+    details: ["بخش بستری", "سه‌تکه: پیراهن، شلوار و کلاه", "آستین‌بلند با نوار دوزی صورتی", "شلوار کمرکشی", "سفارش عمده", "[سایزبندی]"],
+    images: [
+      { src: "/images/products/patient-pink-trim-1.jpg", label: "نمای کامل ست بیمار زنانه نوار دوزی صورتی با کلاه روی مدل", contain: true },
+      { src: "/images/products/patient-pink-trim-2.jpg", label: "نمای تخت ست سه‌تکه‌ی بیمار زنانه نوار دوزی صورتی با یقه‌ی برگردان", contain: true },
+      { src: "/images/products/patient-pink-trim-3.jpg", label: "نمای زاویه‌دار ست سه‌تکه‌ی بیمار زنانه نوار دوزی صورتی با یقه‌ی گرد", contain: true },
+    ],
+  },
+  {
     slug: "surgical-scrubs",
     title: "لباس جراحی",
     collection: "staff",
@@ -207,6 +269,46 @@ export const products: Product[] = [
       { src: "/images/products/surgical-scrubs-2.jpg", label: "کادر درمان با لباس جراحی" },
       { src: "/images/products/surgical-scrubs-3.jpg", label: "جراح با کلاه و ماسک" },
       { src: "/images/products/surgical-scrubs-4.jpg", label: "جراح با لباس جراحی در اتاق عمل" },
+    ],
+  },
+  {
+    slug: "staff-scrubs-black",
+    title: "ست اسکراب پرسنل (مشکی با دوخت زرد)",
+    collection: "staff",
+    fabric: "[پارچه]",
+    use: "کادر درمان",
+    type: "[یکبارمصرف / چندبارمصرف]",
+    summary: "ست سه‌تکه‌ی بلوز یقه‌هفت آستین‌کوتاه، شلوار کمرکشی و کلاه هم‌رنگ؛ مشکی با دوخت و نوار ظریف زرد روی جیب و چاک پهلو.",
+    description: [
+      "ست سه‌تکه‌ی پرسنل بیمارستان شامل بلوز یقه‌هفت آستین‌کوتاه با جیب سینه و جیب‌های پایینی، شلوار کمرکشی و کلاه هم‌رنگ به رنگ مشکی با جزئیات زرد.",
+      ORDER_NOTE,
+      "[سایزبندی و رنگ‌های موجود]",
+    ],
+    details: ["کادر درمان", "سه‌تکه: بلوز، شلوار و کلاه", "یقه‌هفت آستین‌کوتاه", "جیب سینه و جیب‌های پایینی", "شلوار کمرکشی", "سفارش عمده", "[سایزبندی]"],
+    images: [
+      { src: "/images/products/staff-scrubs-black-1.jpg", label: "نمای کامل ست اسکراب پرسنل مشکی با کلاه روی مدل", contain: true },
+      { src: "/images/products/staff-scrubs-black-2.jpg", label: "نمای تخت ست سه‌تکه‌ی مشکی با جزئیات دوخت زرد روی جیب‌ها", contain: true },
+      { src: "/images/products/staff-scrubs-black-3.jpg", label: "نمای زاویه‌دار ست مشکی با نوار زرد روی چاک پهلو و جیب", contain: true },
+    ],
+  },
+  {
+    slug: "staff-scrubs-white-wrap",
+    title: "ست اسکراب پرسنل (سفید چپ‌وراست)",
+    collection: "staff",
+    fabric: "[پارچه]",
+    use: "کادر درمان",
+    type: "[یکبارمصرف / چندبارمصرف]",
+    summary: "ست سه‌تکه‌ی سفید با بلوز چپ‌وراست بنددار، شلوار کمرکشی و کلاه هم‌رنگ.",
+    description: [
+      "ست سه‌تکه‌ی سفید پرسنل بیمارستان شامل بلوز آستین‌کوتاه یقه‌هفت چپ‌وراست با بند پهلویی و جیب، شلوار کمرکشی و کلاه هم‌رنگ.",
+      ORDER_NOTE,
+      "[سایزبندی و رنگ‌های موجود]",
+    ],
+    details: ["کادر درمان", "سه‌تکه: بلوز، شلوار و کلاه", "مدل چپ‌وراست با بند پهلو", "شلوار کمرکشی", "سفارش عمده", "[سایزبندی]"],
+    images: [
+      { src: "/images/products/staff-scrubs-white-wrap-1.jpg", label: "نمای کامل ست اسکراب پرسنل سفید چپ‌وراست با کلاه روی مدل", contain: true },
+      { src: "/images/products/staff-scrubs-white-wrap-2.jpg", label: "نمای تخت ست سه‌تکه‌ی سفید چپ‌وراست با بند پهلو", contain: true },
+      { src: "/images/products/staff-scrubs-white-wrap-3.jpg", label: "نمای زاویه‌دار ست سفید چپ‌وراست با شلوار و کلاه", contain: true },
     ],
   },
   {
