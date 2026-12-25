@@ -532,7 +532,7 @@ export const craftSteps = [
 ];
 
 export const numbers = [
-  { value: 2000, display: "۲,۰۰۰", unit: "قطعه در ماه", label: "ظرفیت تولید" },
+  { value: 6000, display: "۶,۰۰۰", unit: "قطعه در هفته", label: "ظرفیت تولید" },
   { value: null, display: "مستقیم", unit: "", label: "تولید در کارگاه خودمان، بدون واسطه" },
   { value: null, display: "ثابت", unit: "", label: "مشتریان ثابت در همدان، با سفارش‌های ادامه‌دار" },
 ];

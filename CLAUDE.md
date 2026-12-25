@@ -7,8 +7,8 @@ women, men, children), پک بیمار (new: admission pack, configurable per wa
 
 ## Goal & facts
 - Single conversion: a phone call / messenger contact for a bulk-order enquiry.
-- Facts allowed (nothing beyond them): direct production in her own workshop, no middleman; 2,000
-  garments/month; supplies hospitals & pharmacies in Hamedan with repeat customers; bulk orders only.
+- Facts allowed (nothing beyond them): direct production in her own workshop, no middleman; 6,000
+  garments/week; supplies hospitals & pharmacies in Hamedan with repeat customers; bulk orders only.
 - NEVER mention licenses, permits, certifications or standards. Never invent customer names, years,
   statistics or testimonials — use `[bracketed placeholders]` instead.
 - Brand name is one constant, `BRAND_NAME` in `content/site.ts` (provisional). «مهر» = care: let it set
