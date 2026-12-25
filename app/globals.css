@@ -405,14 +405,24 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* pinned mode (set by JS on ≥1024px without reduced motion) */
 .lookbook.is-pinned { padding-block: 0; }
-.lookbook.is-pinned .lb-pin { position: sticky; top: 0; height: 100vh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding-block: var(--s8) var(--s4); }
-.lookbook.is-pinned .lb-head { margin-bottom: var(--s4); }
-.lookbook.is-pinned .lb-head .sh { margin-bottom: var(--s2); }
-.lookbook.is-pinned .lb-track { display: flex; flex-wrap: nowrap; align-items: stretch; gap: var(--s4); width: max-content; padding-block: 8px 16px; padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2)); will-change: transform; }
-.lookbook.is-pinned .lb-item { width: clamp(250px, 31vh, 320px); flex-shrink: 0; margin-top: 0; }
-.lookbook.is-pinned .lb-caption { gap: 10px; padding: 14px 16px 14px; }
-.lookbook.is-pinned .lb-title { font-size: 17px; }
-.lookbook.is-pinned .lb-item .garment-label { font-size: 13px; padding: 8px 10px; }
+.lookbook.is-pinned .lb-pin {
+  position: sticky; top: 0; height: 100vh; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: center;
+  padding-top: calc(var(--header-h) + 20px);
+  padding-bottom: clamp(28px, 4.5vh, 52px);
+  background: var(--paper);
+}
+.lookbook.is-pinned .lb-head { margin-bottom: clamp(14px, 2.2vh, 28px); }
+.lookbook.is-pinned .lb-head .sh { margin-bottom: 6px; }
+.lookbook.is-pinned .lb-head .h2 { font-size: clamp(24px, 2.8vw, 38px); line-height: 1.25; }
+.lookbook.is-pinned .lb-track { display: flex; flex-wrap: nowrap; align-items: stretch; gap: var(--s3); width: max-content; padding-block: 6px 14px; padding-inline: max(var(--gutter), calc((100vw - var(--container)) / 2)); will-change: transform; }
+.lookbook.is-pinned .lb-item { width: clamp(240px, 31vh, 300px); flex-shrink: 0; margin-top: 0; }
+.lookbook.is-pinned .lb-media .frame { aspect-ratio: 1 / 1 !important; max-height: clamp(180px, 34vh, 280px); }
+.lookbook.is-pinned .lb-caption { gap: 8px; padding: 12px 14px; }
+.lookbook.is-pinned .lb-title { font-size: 16px; line-height: 1.4; }
+.lookbook.is-pinned .lb-no { font-size: 14px; }
+.lookbook.is-pinned .lb-item .garment-label { font-size: 12.5px; line-height: 1.5; padding: 8px 10px; gap: 2px 10px; }
+.lookbook.is-pinned .lb-cta { font-size: 13.5px; padding-top: 2px; }
 
 /* ── Patient pack spotlight (dark) ────────────────────────────────────────── */
 .pack-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s3); row-gap: var(--s8); align-items: center; }
