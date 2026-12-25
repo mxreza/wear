@@ -57,10 +57,6 @@ export const hero = {
   imageLabel: "پنج نفر از کادر درمان با لباس فرم و کلاه، در رنگ‌های طوسی، آبی، سبز زیتونی و کرم",
 };
 
-export const statement = {
-  text: "هر لباسی که از کارگاه ما بیرون می‌رود، پیش از آن‌که به بیمار یا پزشک برسد، از دست یک خیاط گذشته است. برش دقیق، دوخت تمیز، و سفارشی که در تعداد بالا هم یکدست می‌ماند.",
-};
-
 /** Section headers: Latin italic number + Persian label. */
 export const sections = {
   collections: { no: "No. 01", en: "Collection", label: "مجموعه‌ها", title: "چهار مجموعه، یک دست دوزنده" },

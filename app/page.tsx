@@ -1,7 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import RailShowcase from "@/components/RailShowcase";
-import Statement from "@/components/Statement";
 import Collections from "@/components/Collections";
 import Lookbook from "@/components/Lookbook";
 import PatientPack from "@/components/PatientPack";
@@ -20,7 +19,6 @@ export default function Home() {
         <Hero />
         <Collections />
         <RailShowcase />
-        <Statement />
         <Lookbook />
         <PatientPack />
         <Craft />
