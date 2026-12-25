@@ -1,4 +1,4 @@
-چجimport type { RailGarment } from "@/components/ui/product-rail-gallery";
+import type { RailGarment } from "@/components/ui/product-rail-gallery";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ALL page copy lives here. Components only render what this file provides.
