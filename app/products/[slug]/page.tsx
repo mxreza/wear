@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
-  brand, collections, contact, lookbookLabels, productBySlug, productHref, productPage, products, productsIn,
+  brand, collections, contact, lookbookLabels, productBySlug, productHref, productPage, products, productsIn, SITE_URL,
 } from "@/content/site";
 import { faDigits } from "@/lib/fa";
 import Header from "@/components/Header";
@@ -22,7 +22,30 @@ type Params = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = productBySlug((await params).slug);
   if (!p) return {};
-  return { title: `${p.title} | ${brand.name}`, description: p.summary };
+  const url = `${SITE_URL}${productHref(p.slug)}`;
+  const cover = p.images[0]?.src ?? brand.ogImage;
+  const coverAlt = p.images[0]?.label ?? p.title;
+  const title = `${p.title} | ${brand.name}`;
+  return {
+    title,
+    description: p.summary,
+    alternates: { canonical: productHref(p.slug) },
+    openGraph: {
+      type: "website",
+      locale: "fa_IR",
+      url,
+      siteName: brand.name,
+      title,
+      description: p.summary,
+      images: [{ url: cover, alt: coverAlt }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: p.summary,
+      images: [cover],
+    },
+  };
 }
 
 
@@ -33,8 +56,38 @@ export default async function ProductPage({ params }: Params) {
   const index = products.findIndex((x) => x.slug === p.slug);
   const related = productsIn(p.collection).filter((x) => x.slug !== p.slug);
 
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        name: p.title,
+        description: p.summary,
+        image: p.images.map((img) => `${SITE_URL}${img.src}`),
+        category: collection?.name,
+        brand: {
+          "@type": "Brand",
+          name: brand.name,
+        },
+        url: `${SITE_URL}${productHref(p.slug)}`,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: productPage.breadcrumbHome, item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: collection?.name, item: `${SITE_URL}/#collections` },
+          { "@type": "ListItem", position: 3, name: p.title, item: `${SITE_URL}${productHref(p.slug)}` },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+      />
       <Header home={false} />
       <main id="main">
         <article className="product" aria-labelledby="product-title">

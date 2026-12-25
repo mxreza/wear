@@ -11,6 +11,9 @@
 /** Brand name (provisional). Change it here and it changes everywhere. */
 export const BRAND_NAME = "مهرپوش";
 
+/** Canonical site URL for SEO, Open Graph, sitemap and robots.txt. Update when a custom domain is connected. */
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://wear-gilt.vercel.app";
+
 export const brand = {
   name: BRAND_NAME,
   fullName: `کارگاه پوشاک پزشکی ${BRAND_NAME}`,
@@ -18,6 +21,7 @@ export const brand = {
   logo: "", // e.g. "/images/logo.svg" — replaces the monogram when set
   description: "پوشاک بیمار، لباس جراحی و پک بیمار؛ دوخته‌شده در کارگاهی در همدان.",
   madeIn: "تولید در همدان",
+  ogImage: "/images/hero-team.webp",
 };
 
 export const contact = {
