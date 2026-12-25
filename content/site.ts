@@ -12,7 +12,7 @@
 export const BRAND_NAME = "مهرپوش";
 
 /** Canonical site URL for SEO, Open Graph, sitemap and robots.txt. Update when a custom domain is connected. */
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://wear-gilt.vercel.app";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.mehrpoush.ir";
 
 export const brand = {
   name: BRAND_NAME,
