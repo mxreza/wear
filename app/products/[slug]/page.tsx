@@ -10,6 +10,7 @@ import Contact from "@/components/Contact";
 import CareLabel from "@/components/CareLabel";
 import Media from "@/components/Media";
 import Stitch from "@/components/Stitch";
+import ProductGallery from "@/components/motion/ProductGallery";
 
 export const dynamicParams = false;
 
@@ -119,22 +120,7 @@ export default async function ProductPage({ params }: Params) {
                 </div>
               </div>
 
-              <div className="product-gallery" aria-label={productPage.galleryLabel}>
-                {p.images.map((img, i, all) => (
-                  /* The cover is on the first screen: no reveal, so it paints without waiting for JS. */
-                  <div key={img.src} className={i === 0 ? "product-shot" : "product-shot rv"} data-reveal={i === 0 ? undefined : true}>
-                    {/* first: tall cover; pairs: portrait; a leftover last photo spans the row: landscape */}
-                    <Media
-                      src={img.src}
-                      label={img.label}
-                      ratio={i === 0 ? "4 / 5" : i === all.length - 1 && i % 2 === 1 ? "3 / 2" : "4 / 5"}
-                      priority={i === 0}
-                      parallax={i > 0 && !img.contain}
-                      contain={img.contain}
-                    />
-                  </div>
-                ))}
-              </div>
+              <ProductGallery images={p.images} label={productPage.galleryLabel} />
             </div>
 
             <div className="product-more" data-reveal>
