@@ -15,8 +15,10 @@ export default function Clients() {
           {clients.items.map((c, i) => (
             <li key={i} className="client rv" style={{ ["--i" as string]: i }}>
               {c.logo ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img className="client-logo" src={c.logo} alt="" loading="lazy" />
+                <div className="client-media">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img className="client-photo" src={c.logo} alt={`نمای ${c.name}`} loading="lazy" decoding="async" />
+                </div>
               ) : (
                 <span className="client-logo client-logo--ph" aria-hidden="true">{initial(c.name)}</span>
               )}

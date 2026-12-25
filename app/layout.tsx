@@ -7,8 +7,8 @@ import SmoothScroll from "@/components/motion/SmoothScroll";
 import ScrollProgress from "@/components/motion/ScrollProgress";
 import RevealObserver from "@/components/motion/RevealObserver";
 
-const siteTitle = `${brand.name} | کارگاه پوشاک بیمار، لباس جراحی و پک بیمار، همدان`;
-const siteDescription = `${brand.fullName}: پوشاک بیمار، لباس جراحی و کادر درمان، و پک بیمار برای بیمارستان‌ها، درمانگاه‌ها و مراکز درمانی. تولید مستقیم، سفارش عمده.`;
+const siteTitle = `${brand.name} | ${brand.tagline}`;
+const siteDescription = `${brand.fullName}: پوشاک بیمار، لباس جراحی و کادر درمان، منسوجات نوزاد و پک بیمار برای بیمارستان‌ها، درمانگاه‌ها و مراکز درمانی. تولید مستقیم، سفارش عمده.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,9 +21,11 @@ export const metadata: Metadata = {
     "اسکراب پرسنل",
     "پک بیمار",
     "گان بیمار",
+    "البسه بیمارستانی و پزشکی",
     "تولیدی لباس بیمارستان همدان",
     "سفارش عمده پوشاک پزشکی",
     "مهرپوش",
+    "Mehrpoosh",
   ],
   alternates: {
     canonical: "/",
@@ -38,7 +40,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: brand.ogImage,
-        alt: brand.fullName,
+        width: 1200,
+        height: 630,
+        alt: `${brand.fullName} — ${contact.person}، ${contact.role} — ${contact.phoneDisplay}`,
       },
     ],
   },
@@ -60,11 +64,17 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: brand.fullName,
-  alternateName: brand.name,
+  alternateName: [brand.name, brand.englishName],
   description: siteDescription,
   url: SITE_URL,
+  logo: `${SITE_URL}${brand.logo}`,
   image: `${SITE_URL}${brand.ogImage}`,
   telephone: `+98${contact.phoneTel.replace(/^0/, "")}`,
+  founder: {
+    "@type": "Person",
+    name: contact.person,
+    jobTitle: contact.role,
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: "همدان",

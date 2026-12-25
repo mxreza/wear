@@ -18,9 +18,9 @@ export default function Home() {
       <Header />
       <main id="main">
         <Hero />
+        <Collections />
         <RailShowcase />
         <Statement />
-        <Collections />
         <Lookbook />
         <PatientPack />
         <Craft />

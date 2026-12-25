@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { productHref, products, SITE_URL } from "@/content/site";
+import { collectionHref, collections, productHref, products, SITE_URL } from "@/content/site";
 
 export const dynamic = "force-static";
 
@@ -12,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    ...collections.map((c) => ({
+      url: `${SITE_URL}${collectionHref(c.id)}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.9,
+    })),
     ...products.map((p) => ({
       url: `${SITE_URL}${productHref(p.slug)}`,
       lastModified: now,

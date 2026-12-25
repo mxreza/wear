@@ -1,37 +1,14 @@
-# Temporary sample photos (Pexels)
+# Image credits
 
-Free stock photos from https://www.pexels.com (Pexels License: free to use, attribution not required).
-They are NOT Mehrpoosh's own work — replace them with the workshop's own photos before launch,
-especially the lookbook (نمونه‌کارها) and product pages, which present the photos as Mehrpoosh's products.
-Supplied by the owner (NOT Pexels): `hero-team.webp` (hero), `atelier-workshop-own.webp` (atelier),
-`products/patient-set-1.webp` (gown/cap/pants set), `products/patient-pack-1.webp`, `pack.webp`, `product-pack.webp`
-(patient pack; white background extended to each frame's ratio). They are shown whole (`contain`), not cropped.
-Product covers (`*-1.jpg`) are cropped to 4:5 (720×900); other photos are resized to ≤ 1100px.
+All temporary Pexels stock photos have been removed. Every product, category, rail cutout,
+logo, business card, workshop photo, and hospital photo in `public/images/` is supplied by
+**Mehrpoosh (مهرپوش)**.
 
-| File | Pexels photo |
-|---|---|
-| product-gown.jpg | https://www.pexels.com/photo/6010813/ |
-| collection-staff.jpg | https://www.pexels.com/photo/11661517/ |
-| products/patient-gown-1.jpg | https://www.pexels.com/photo/6010813/ |
-| products/patient-gown-2.jpg | https://www.pexels.com/photo/6010891/ |
-| products/patient-gown-3.jpg | https://www.pexels.com/photo/6010928/ |
-| products/patient-gown-4.jpg | https://www.pexels.com/photo/6129685/ |
-| products/mri-set-1.jpg | https://www.pexels.com/photo/7089389/ |
-| products/mri-set-2.jpg | https://www.pexels.com/photo/7089622/ |
-| products/mri-set-3.jpg | https://www.pexels.com/photo/7089402/ |
-| products/mri-set-4.jpg | https://www.pexels.com/photo/7088829/ |
-| products/patient-set-3.jpg | https://www.pexels.com/photo/6011572/ |
-| products/surgical-scrubs-1.jpg | https://www.pexels.com/photo/2324837/ |
-| products/surgical-scrubs-2.jpg | https://www.pexels.com/photo/11661517/ |
-| products/surgical-scrubs-3.jpg | https://www.pexels.com/photo/7585019/ |
-| products/surgical-scrubs-4.jpg | https://www.pexels.com/photo/4769135/ |
-| products/spunbond-set-1.jpg | https://www.pexels.com/photo/8538592/ |
-| products/spunbond-set-2.jpg | https://www.pexels.com/photo/3993240/ |
-| products/spunbond-set-3.jpg | https://www.pexels.com/photo/28762830/ |
-| products/tetron-set-1.jpg | https://www.pexels.com/photo/30674582/ |
-| products/tetron-set-2.jpg | https://www.pexels.com/photo/5430213/ |
-| products/tetron-set-3.jpg | https://www.pexels.com/photo/8460157/ |
-| products/tetron-set-4.jpg | https://www.pexels.com/photo/8460373/ |
-| products/tetron-kids-1.jpg | https://www.pexels.com/photo/6129141/ |
-| products/tetron-kids-2.jpg | https://www.pexels.com/photo/6129683/ |
-| products/tetron-kids-3.jpg | https://www.pexels.com/photo/11733651/ |
+- `public/images/hero-team.webp` — owner-supplied hero photo
+- `public/images/atelier-workshop-own.webp` — owner-supplied workshop photo
+- `public/images/logo-mark.png` — symbol extracted from owner-supplied Mehrpoosh logo
+- `public/images/og-card.jpg` — Open Graph preview card prepared from owner-supplied business card
+- `public/images/collection-*.webp` — owner-supplied category cover images
+- `public/images/products/*.webp` — owner-supplied product photography (full-resolution WebP)
+- `public/images/rail/*.webp` — transparent garment cutouts prepared from owner-supplied product photos
+- `public/images/clients/*.webp` — owner-supplied photos of partner hospitals in Hamedan

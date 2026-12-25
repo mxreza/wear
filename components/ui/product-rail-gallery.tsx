@@ -62,10 +62,10 @@ const HOOK_TOP = 4;
 const RAIL_R = 4.6;
 const REST = -70;
 const PERSPECTIVE = 1100;
-const GAP = 0.035;
-const MAX_H = 400;
+const GAP = 0.01;
+const MAX_H = 440;
 const MIN_WIDE_H = 200;
-const CAROUSEL_H = 340;
+const CAROUSEL_H = 400;
 const DEFAULT_LABELS: ClothingRailHeroLabels = { front: "Front", back: "Back", close: "Close", show: "Show" };
 
 type Tone = { d: string; t: number };
@@ -573,7 +573,7 @@ export function ClothingRailHero({
   const returnFocus = React.useRef(null as number | null);
   const pendingOpen = React.useRef(-1);
   const pointer = React.useRef({ id: -1, index: -1, x: 0, y: 0, t: 0, moved: false, kind: "", swipe: 0, lastX: 0, lastT: 0, v: 0 });
-  const sideWidths = React.useMemo(() => items.map((item) => (item.image ? (item.sideImage ? 0.3 : 0.4) : SIDE[item.kind ?? "tee"].width)), [items]);
+  const sideWidths = React.useMemo(() => items.map((item) => (item.image ? (item.sideImage ? 0.24 : 0.28) : SIDE[item.kind ?? "tee"].width)), [items]);
   const live = React.useRef({ active: null as number | null, size, reduced, count, openIndex: null as number | null, carouselIndex: 0, sideWidths, visible: true });
   live.current = { ...live.current, active, size, reduced, count, openIndex, sideWidths };
 

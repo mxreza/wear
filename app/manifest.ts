@@ -16,9 +16,9 @@ export default function manifest(): MetadataRoute.Manifest {
     dir: "rtl",
     icons: [
       {
-        src: "/icon.svg",
-        sizes: "any",
-        type: "image/svg+xml",
+        src: "/images/logo-mark.png",
+        sizes: "256x256",
+        type: "image/png",
       },
     ],
   };

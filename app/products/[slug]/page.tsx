@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
-  brand, collections, contact, lookbookLabels, productBySlug, productHref, productPage, products, productsIn, SITE_URL,
+  brand, collectionHref, collections, contact, lookbookLabels, productBySlug, productHref, productPage, products, productsIn, SITE_URL,
 } from "@/content/site";
 import { faDigits } from "@/lib/fa";
 import Header from "@/components/Header";
@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = productBySlug((await params).slug);
   if (!p) return {};
   const url = `${SITE_URL}${productHref(p.slug)}`;
-  const cover = p.images[0]?.src ?? brand.ogImage;
-  const coverAlt = p.images[0]?.label ?? p.title;
+  const cover = p.images[0]?.src || brand.ogImage;
+  const coverAlt = p.images[0]?.label || p.title;
   const title = `${p.title} | ${brand.name}`;
   return {
     title,
@@ -62,9 +62,11 @@ export default async function ProductPage({ params }: Params) {
       {
         "@type": "Product",
         name: p.title,
+        sku: p.slug,
         description: p.summary,
-        image: p.images.map((img) => `${SITE_URL}${img.src}`),
+        image: p.images.filter((img) => img.src).map((img) => `${SITE_URL}${img.src}`),
         category: collection?.name,
+        material: p.fabric,
         brand: {
           "@type": "Brand",
           name: brand.name,
@@ -75,7 +77,7 @@ export default async function ProductPage({ params }: Params) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: productPage.breadcrumbHome, item: `${SITE_URL}/` },
-          { "@type": "ListItem", position: 2, name: collection?.name, item: `${SITE_URL}/#collections` },
+          { "@type": "ListItem", position: 2, name: collection?.name ?? "پک بیمار", item: collection ? `${SITE_URL}${collectionHref(collection.id)}` : `${SITE_URL}/#pack` },
           { "@type": "ListItem", position: 3, name: p.title, item: `${SITE_URL}${productHref(p.slug)}` },
         ],
       },
@@ -95,7 +97,7 @@ export default async function ProductPage({ params }: Params) {
             <nav className="breadcrumb" aria-label="مسیر صفحه">
               <ol>
                 <li><a href="/">{productPage.breadcrumbHome}</a></li>
-                <li><a href="/#collections">{collection?.name}</a></li>
+                <li><a href={collection ? collectionHref(collection.id) : "/#pack"}>{collection?.name ?? "پک بیمار"}</a></li>
                 <li aria-current="page">{p.title}</li>
               </ol>
             </nav>
